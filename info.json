@@ -1,0 +1,69 @@
+{
+  "id": "plugin.com.pot-app.openclaw",
+  "plugin_type": "translate",
+  "icon": "openclaw.svg",
+  "display": "OpenClaw",
+  "homepage": "https://github.com/pot-app/pot-app-translate-plugin-template",
+  "needs": [
+    {
+      "key": "apiKey",
+      "display": "API密钥",
+      "type": "input"
+    },
+    {
+      "key": "requestPath",
+      "display": "URL",
+      "type": "input",
+      "default": "http://127.0.0.1:18789/v1"
+    },
+    {
+      "key": "model",
+      "display": "模型",
+      "type": "input",
+      "default": "openclaw"
+    },
+    {
+      "key": "promptList",
+      "display": "Prompt List",
+      "type": "promptList",
+      "default": [
+        {
+          "role": "system",
+          "content": "You are a professional translation engine, please translate the text into a colloquial, professional, elegant and fluent content, without the style of machine translation. You must only translate the text content, never interpret it."
+        },
+        {
+          "role": "user",
+          "content": "Translate into $to:\n\"\"\"\n$text\n\"\"\""
+        }
+      ]
+    }
+  ],
+  "language": {
+    "auto": "auto",
+    "zh_cn": "Simplified Chinese",
+    "zh_tw": "Traditional Chinese",
+    "en": "English",
+    "ja": "Japanese",
+    "ko": "Korean",
+    "fr": "French",
+    "es": "Spanish",
+    "ru": "Russian",
+    "de": "German",
+    "it": "Italian",
+    "tr": "Turkish",
+    "pt_pt": "Portuguese",
+    "pt_br": "Brazilian Portuguese",
+    "vi": "Vietnamese",
+    "id": "Indonesian",
+    "th": "Thai",
+    "ms": "Malay",
+    "ar": "Arabic",
+    "hi": "Hindi",
+    "mn_cy": "Mongolian",
+    "mn_mo": "Mongolian",
+    "km": "Khmer",
+    "nb_no": "Norwegian Bokmal",
+    "nn_no": "Norwegian Nynorsk",
+    "fa": "Persian"
+  }
+}
